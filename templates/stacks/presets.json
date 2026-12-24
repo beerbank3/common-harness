@@ -1,0 +1,38 @@
+{
+  "node": {
+    "label": "Node.js / TypeScript",
+    "commands": {
+      "lint": "npm run lint --if-present",
+      "typecheck": "npm run typecheck --if-present",
+      "test": "npm test --if-present",
+      "build": "npm run build --if-present"
+    }
+  },
+  "python": {
+    "label": "Python",
+    "commands": {
+      "lint": "ruff check .",
+      "typecheck": "mypy .",
+      "test": "pytest",
+      "build": ""
+    }
+  },
+  "go": {
+    "label": "Go",
+    "commands": {
+      "lint": "go vet ./...",
+      "typecheck": "",
+      "test": "go test ./...",
+      "build": "go build ./..."
+    }
+  },
+  "generic": {
+    "label": "Generic",
+    "commands": {
+      "lint": "",
+      "typecheck": "",
+      "test": "",
+      "build": ""
+    }
+  }
+}

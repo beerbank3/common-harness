@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": {
+    "name": "{{PROJECT_NAME}}",
+    "stack": "{{STACK}}"
+  },
+  "budgets": {
+    "maxAgentsBytes": 16000,
+    "maxAgentsLines": 150,
+    "maxDocBytes": 24000
+  },
+  "requiredFiles": [
+    "AGENTS.md",
+    "docs/harness/ARCHITECTURE.md",
+    "docs/harness/CONVENTIONS.md",
+    "docs/harness/DOMAIN.md",
+    "docs/harness/VERIFICATION.md",
+    ".harness/config.json"
+  ],
+  "protectedPaths": [
+    ".env",
+    ".env.*",
+    ".harness/config.json"
+  ],
+  "commands": {
+    "lint": "{{CMD_LINT}}",
+    "typecheck": "{{CMD_TYPECHECK}}",
+    "test": "{{CMD_TEST}}",
+    "build": "{{CMD_BUILD}}"
+  }
+}

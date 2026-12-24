@@ -1,0 +1,32 @@
+{
+  "name": "common-harness",
+  "version": "1.0.0",
+  "description": "공통 AI 코딩 에이전트 하네스 엔지니어링 시스템 (컨텍스트·규칙 템플릿 + 진단/검증 CLI)",
+  "type": "module",
+  "bin": {
+    "harness": "./bin/harness.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/beerbank3/common-harness.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "self-check": "node ./bin/harness.mjs check . --strict"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "harness-engineering",
+    "ai-agent",
+    "agents-md",
+    "context-engineering"
+  ]
+}
